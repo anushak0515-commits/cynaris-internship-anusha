@@ -54,3 +54,35 @@ Completed
 
 \- README.md
 
+
+
+
+
+
+
+\## Dashboard Screenshots
+
+\- week3\_day1\_overview.png
+
+\- week3\_day1\_datamodel.png
+
+\- week3\_day1\_drilldown.png
+
+\- week3\_day1\_kpisummary.png
+
+
+
+\## GitHub Submission
+
+\- Pull Request: #12
+
+\- Branch: feature/week-3-day-1
+
+\- Status: Submitted for review
+
+
+
+\## Publishing
+
+\- Power BI online view-only link: Pending account access.
+
