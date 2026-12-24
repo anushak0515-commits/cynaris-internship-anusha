@@ -1,0 +1,67 @@
+contract:
+  name: Sales Data Contract
+  version: "1.0"
+  description: Data quality agreement for sales reporting
+
+producer:
+  name: Sales Data Provider
+  responsibility:
+    - Provide accurate sales records
+    - Maintain valid product and region information
+    - Submit updated sales data
+
+consumer:
+  name: Business Intelligence Dashboard
+  responsibility:
+    - Use validated sales data
+    - Generate sales reports
+    - Report data quality issues
+
+schema:
+  id:
+    type: integer
+    required: true
+    unique: true
+
+  product:
+    type: string
+    required: true
+
+  region:
+    type: string
+    required: true
+
+  amount:
+    type: number
+    required: true
+    minimum: 0
+
+  sale_date:
+    type: date
+    required: true
+
+  quantity:
+    type: integer
+    required: true
+    minimum: 0
+
+  discount:
+    type: number
+    required: true
+    minimum: 0
+    maximum: 1
+
+quality_rules:
+  - no_missing_required_values
+  - unique_sales_ids
+  - no_negative_amounts
+  - valid_discount_range
+  - valid_sale_dates
+
+delivery:
+  format: CSV
+  frequency: Daily
+
+failure_handling:
+  action: Reject_invalid_records
+  notify: Consumer
